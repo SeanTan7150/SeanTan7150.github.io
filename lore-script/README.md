@@ -23,7 +23,7 @@ The story follows the **unified continuity** chosen in [the Detailed Reference](
 
 **[DIRECTING.md](DIRECTING.md)**: how to make a scene land (pacing, framing, point of view, body language, light and sound, restraint). Check it before building or changing any scene.
 
-Rough scroll budget: SCRIPT-1 ≈ 1,500vh (the current demo is its first half). Later scripts run 1,200–1,800vh each; about 15,600vh in total. Every script works as its own page section with its own progress-bar labels, and the left progress bar shows the current act.
+Built so far: SCRIPT-1 is index.html (8,480 units), SCRIPT-2 is the-dungeon.html (8,255) and SCRIPT-3 is the-wall.html (6,750), each linked to the next by a Continue button. 100 units = one screen height of scrolling. Later scripts are written but not built yet. Every script has its own progress-bar labels, and the left progress bar shows the current act.
 
 ---
 

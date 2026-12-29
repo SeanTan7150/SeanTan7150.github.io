@@ -67,6 +67,21 @@ Gathered from film editing, manga panelling, pixel-art games and scroll-driven p
 
 18. **Respect `prefers-reduced-motion`.** Tone down shakes, fast zooms and flashes for readers who turned off animation.
 
+## 7 · Where the eye goes first
+
+The reader doesn't read the whole screen. The eye jumps to a few places in a fixed order of pull, and anything outside those places may as well not exist. A clue the reader is meant to see must win that fight. If it doesn't, it isn't mysterious, just missed (the first Script 3 signal: a 1-pixel green blink in a corner, under a wall of text).
+
+19. **Motion beats everything.** One thing moving in a still frame is where every eye goes. The bigger the motion contrast with the background, the stronger the pull. To plant a clue, make it the only thing moving, or stop everything else around it.
+20. **Then brightness and contrast.** The brightest, sharpest spot wins. A glow in a dark frame is found at once; a glow in a busy bright frame is lost.
+21. **A colour that is alone.** One hue against a different one (green in a red world, red in a green recording) pops out without the reader trying. Never let colour be the only signal: pair it with motion or light.
+22. **Isolation.** An object with empty space around it stands out. Darken, blur or clear the rest of the frame; a vignette or a push-in does this.
+23. **Faces and text pull the eye, and so do eyes looking at you.** Use this on purpose: a single eye opening toward the camera is a hit. Don't spend it on clutter.
+24. **Sound points the way.** A beep in time with a blink tells the reader where to look before they find it.
+25. **Keep the eye's spot across a cut (eye trace).** Put the next shot's point of interest where the reader was already looking, or lead them there with motion. If it jumps across the screen, they lose a beat finding it.
+26. **Plant, then confirm.** Mystery means you don't notice; the reader must. Make the plant obvious to the reader (push in, isolate, sound), keep the hero facing away, then confirm with one line ("You never notice the little green light"). That is dramatic irony, and it only works if the reader saw it.
+27. **Show the record, don't print it.** A paragraph on screen is a stop sign: readers skim or yawn. Turn lore text into a picture they watch (a recording, a diagram, a flashback). Keep words to short tags, a few words each, and one per beat.
+28. **Staging test.** Could the beat be read in silhouette, with no words? If the reader needs the caption to know what happened, the picture isn't doing its job.
+
 ---
 
 ## Rules of restraint
@@ -81,8 +96,8 @@ Gathered from film editing, manga panelling, pixel-art games and scroll-driven p
 2. Is this beat a **build**, a **hit**, a **reaction** or a **rest**?
 3. How much **scroll** is it worth compared with the scenes around it?
 4. Who is the camera **looking at**, and why that person or thing?
-5. Is something always **moving**?
-6. Would **silence**, **stillness** or a **wide shot** do more than another line of dialogue?
+5. Is something always **moving**? And is the one thing the reader must see the **first** thing their eye lands on (section 7)?
+6. Would **silence**, **stillness** or a **wide shot** do more than another line of dialogue? Is there a block of text that could be a picture instead?
 7. Has this script already used its big tools too often?
 
 ---
@@ -94,3 +109,4 @@ Gathered from film editing, manga panelling, pixel-art games and scroll-driven p
 - [Natsume Fusanosuke on manga panels](https://japanesestudies.org.uk/ejcjs/vol21/iss2/holt_fukuda.html) · [Clip Studio: Manga layouts](https://clipstudio.net/how-to-draw/archives/160963) · [Decompression (comics)](https://en.wikipedia.org/wiki/Decompression_(comics)) · [ComicsAlliance on Akira](https://comicsalliance.com/katsuhiro-otomo-akira/)
 - [Game Developer: Dramatic pixel games](https://www.gamedeveloper.com/game-platforms/how-to-make-a-game-graphics-more-dramatic-take-pixel-games-as-example)
 - [The Pudding: Responsive scrollytelling](https://pudding.cool/process/responsive-scrollytelling/) · [Chrome: Scrollytelling](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/scrollytelling) · [Zan Armstrong: Who controls the pace](https://medium.com/@zanarmstrong/why-choose-scrollytelling-steppers-155a59dd97fe)
+- Where the eye goes: [Where to look at the movies (Bruckert et al.)](https://arxiv.org/abs/2102.13378) · [How we really watch a movie (DIEM, Tim Smith)](https://www.rogerebert.com/scanners/how-we-really-watch-a-movie) · [Eye trace and the rule of six](https://artlist.io/blog/eye-trace-and-rule-of-six-editing/) · [Visual hierarchy](https://en.wikipedia.org/wiki/Visual_hierarchy) · [Visual attention in motion design](https://invisionapp.com/blog/visual-attention-motion-design)
